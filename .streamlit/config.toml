@@ -1,0 +1,13 @@
+# Dark only: the charts use matching colours from quantrisk/charts.py.
+[theme]
+base = "dark"
+primaryColor = "#338ced"
+backgroundColor = "#191919"
+secondaryBackgroundColor = "#0b0b0b"
+textColor = "#efefef"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"  # hides the settings menu, whose Light option would not match the charts

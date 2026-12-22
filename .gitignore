@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+# API keys: never commit
+.env
+.streamlit/secrets.toml
+# Licensed market data and exports built from it: never commit
+data/
+outputs/
+*.xlsx
